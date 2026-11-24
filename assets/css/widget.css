@@ -1,0 +1,303 @@
+/* Sell.AI Assistant for Services — chat widget */
+#sellai-svc-root {
+	--sellai-svc-accent: #7C5CC4;
+	--sellai-svc-text: #1d2327;
+	--sellai-svc-muted: #646970;
+	--sellai-svc-bg: #ffffff;
+	--sellai-svc-soft: #f3f4f6;
+	position: fixed;
+	bottom: 20px;
+	z-index: 99999;
+	font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	color: var(--sellai-svc-text);
+}
+#sellai-svc-root.sellai-svc-pos-right { right: 20px; }
+#sellai-svc-root.sellai-svc-pos-left { left: 20px; }
+#sellai-svc-root *, #sellai-svc-root *::before, #sellai-svc-root *::after { box-sizing: border-box; }
+
+#sellai-svc-root button { font: inherit; cursor: pointer; }
+
+.sellai-svc-launcher {
+	width: 56px;
+	height: 56px;
+	border: 0;
+	border-radius: 50%;
+	background: var(--sellai-svc-accent);
+	color: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, .2);
+	margin-left: auto;
+	padding: 0;
+}
+.sellai-svc-pos-left .sellai-svc-launcher { margin-left: 0; }
+.sellai-svc-launcher:focus-visible, #sellai-svc-root button:focus-visible, .sellai-svc-input:focus-visible { outline: 2px solid var(--sellai-svc-accent); outline-offset: 2px; }
+
+.sellai-svc-panel {
+	width: 360px;
+	max-width: calc(100vw - 32px);
+	height: 520px;
+	max-height: calc(100vh - 110px);
+	background: var(--sellai-svc-bg);
+	border-radius: 12px;
+	box-shadow: 0 8px 30px rgba(0, 0, 0, .18);
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	margin-bottom: 12px;
+}
+.sellai-svc-panel[hidden] { display: none; }
+
+.sellai-svc-header {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	padding: 9px 10px 9px 14px;
+	background: var(--sellai-svc-accent);
+	color: #fff;
+}
+.sellai-svc-title { flex: 1; font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sellai-svc-icon {
+	background: transparent;
+	border: 0;
+	color: #fff;
+	width: 32px;
+	height: 32px;
+	border-radius: 6px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+}
+.sellai-svc-icon:hover { background: rgba(255, 255, 255, .18); }
+
+.sellai-svc-log { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+.sellai-svc-msg { max-width: 85%; padding: 8px 12px; border-radius: 12px; word-wrap: break-word; }
+.sellai-svc-msg p { margin: 0 0 6px; }
+.sellai-svc-msg p:last-child { margin-bottom: 0; }
+.sellai-svc-msg ul { margin: 4px 0 6px; padding-left: 18px; }
+.sellai-svc-msg a { color: inherit; text-decoration: underline; }
+.sellai-svc-assistant { background: var(--sellai-svc-soft); align-self: flex-start; border-bottom-left-radius: 4px; }
+.sellai-svc-user { background: var(--sellai-svc-accent); color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; white-space: pre-wrap; }
+.sellai-svc-typing { color: var(--sellai-svc-muted); font-style: italic; }
+.sellai-svc-error { background: #fcf0f1; color: #8a2424; }
+
+.sellai-svc-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 14px 8px; }
+.sellai-svc-chips:empty { display: none; }
+.sellai-svc-chip {
+	border: 1px solid var(--sellai-svc-accent);
+	color: var(--sellai-svc-accent);
+	background: #fff;
+	border-radius: 16px;
+	padding: 5px 12px;
+	font-size: 13px;
+}
+.sellai-svc-chip:hover { background: var(--sellai-svc-accent); color: #fff; }
+
+.sellai-svc-form { display: flex; gap: 8px; padding: 10px 12px; border-top: 1px solid #e5e7eb; align-items: flex-end; }
+.sellai-svc-input {
+	flex: 1;
+	resize: none;
+	border: 1px solid #d0d5dd;
+	border-radius: 8px;
+	padding: 8px 10px;
+	font: inherit;
+	max-height: 100px;
+	min-height: 38px;
+	color: var(--sellai-svc-text);
+	background: #fff;
+}
+.sellai-svc-send {
+	border: 0;
+	background: var(--sellai-svc-accent);
+	color: #fff;
+	border-radius: 8px;
+	width: 40px;
+	height: 38px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+}
+.sellai-svc-send:disabled { opacity: .5; cursor: default; }
+.sellai-svc-notice { font-size: 11px; color: var(--sellai-svc-muted); text-align: center; padding: 0 12px 8px; }
+
+
+/* Enquiry form */
+.sellai-svc-notice { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+.sellai-svc-enquiry-link { background: none; border: 0; padding: 0; color: var(--sellai-svc-accent); text-decoration: underline; font-size: 11px; }
+.sellai-svc-formcard { max-width: 100%; width: 100%; background: #fff; border: 1px solid #e5e7eb; }
+.sellai-svc-form-title { display: block; font-size: 14px; margin-bottom: 2px; }
+.sellai-svc-form-intro { color: var(--sellai-svc-muted); font-size: 12px; }
+.sellai-svc-enquiry { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.sellai-svc-field label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 2px; }
+.sellai-svc-field input[type="text"], .sellai-svc-field input[type="tel"], .sellai-svc-field input[type="email"], .sellai-svc-field textarea {
+	width: 100%; border: 1px solid #d0d5dd; border-radius: 6px; padding: 6px 8px; font: inherit; font-size: 13px; color: var(--sellai-svc-text); background: #fff;
+}
+.sellai-svc-field select, .sellai-svc-field input[type="date"], .sellai-svc-field input[type="number"] { width: 100%; border: 1px solid #d0d5dd; border-radius: 6px; padding: 6px 8px; font: inherit; font-size: 13px; background: #fff; color: var(--sellai-svc-text); }
+.sellai-svc-field[hidden] { display: none; }
+.sellai-svc-field [aria-invalid="true"] { border-color: #d63638; }
+.sellai-svc-field-error { color: #b32d2e; font-size: 12px; }
+.sellai-svc-field-error:empty { display: none; }
+.sellai-svc-hint { color: var(--sellai-svc-muted); font-size: 12px; }
+.sellai-svc-pref { border: 0; margin: 0; padding: 0; font-size: 12px; }
+.sellai-svc-pref legend { font-weight: 600; padding: 0; margin-bottom: 2px; }
+.sellai-svc-pref label { margin-right: 10px; }
+.sellai-svc-consent label { font-weight: 400; font-size: 12px; display: flex; gap: 6px; align-items: flex-start; }
+.sellai-svc-consent input { margin-top: 2px; }
+.sellai-svc-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; opacity: 0; }
+.sellai-svc-form-actions { display: flex; gap: 10px; align-items: center; }
+.sellai-svc-btn { background: var(--sellai-svc-accent); color: #fff; border: 0; border-radius: 6px; padding: 8px 14px; font-weight: 600; }
+.sellai-svc-btn:disabled { opacity: .6; }
+.sellai-svc-btn-link { background: none; border: 0; color: var(--sellai-svc-muted); text-decoration: underline; padding: 0; }
+
+/* Header extras, typing dots, launcher label (shared by all styles) */
+.sellai-svc-avatar { display: none; }
+.sellai-svc-titles { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.sellai-svc-subtitle { display: none; font-size: 11px; line-height: 1.3; opacity: .85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sellai-svc-launcher-label { display: none; }
+.sellai-svc-launcher-icon { display: flex; }
+.sellai-svc-launcher .sellai-svc-icon-close { display: none; }
+.sellai-svc-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.sellai-svc-dots { display: inline-flex; gap: 4px; padding: 4px 2px; }
+.sellai-svc-dots i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .35; animation: sellai-svc-dot 1.2s infinite ease-in-out; }
+.sellai-svc-dots i:nth-child(2) { animation-delay: .15s; }
+.sellai-svc-dots i:nth-child(3) { animation-delay: .3s; }
+@keyframes sellai-svc-dot { 0%, 80%, 100% { opacity: .25; transform: translateY(0); } 40% { opacity: .8; transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) { .sellai-svc-dots i { animation: none; } }
+
+/* ── Styles (Settings → Chat window → Style) ─────────────────────────── */
+/* Soft — Soft: gradient header, avatar, rounded bubbles, pill input */
+#sellai-svc-root.sellai-svc-style-soft { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-launcher { width: 60px; height: 60px; background: linear-gradient(135deg, var(--sellai-svc-accent), color-mix(in srgb, var(--sellai-svc-accent) 70%, #000)); box-shadow: 0 10px 30px color-mix(in srgb, var(--sellai-svc-accent) 45%, transparent); transition: transform .2s; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-launcher:hover { transform: scale(1.06); }
+#sellai-svc-root.sellai-svc-style-soft.sellai-svc-open .sellai-svc-icon-chat { display: none; }
+#sellai-svc-root.sellai-svc-style-soft.sellai-svc-open .sellai-svc-launcher .sellai-svc-icon-close { display: flex; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-panel { width: 380px; height: 600px; border-radius: 22px; box-shadow: 0 24px 60px rgba(15, 23, 42, .22), 0 2px 8px rgba(15,23,42,.08); animation: sellai-a-in .25s ease-out; }
+@keyframes sellai-a-in { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: none; } }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-header { padding: 11px 10px 11px 14px; gap: 10px; background: linear-gradient(135deg, var(--sellai-svc-accent), color-mix(in srgb, var(--sellai-svc-accent) 65%, #1e1b4b)); }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-avatar { display: flex; width: 30px; height: 30px; border-radius: 50%; background: rgba(255,255,255,.22); align-items: center; justify-content: center; font-weight: 700; font-size: 13px; position: relative; flex-shrink: 0; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-avatar::after { content: ""; position: absolute; right: 0; bottom: 0; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; border: 2px solid #fff; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-title { font-size: 14px; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-subtitle { display: block; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-log { background: #f8fafc; padding: 18px 16px; gap: 10px; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-msg { border-radius: 18px; padding: 10px 14px; line-height: 1.5; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-assistant { background: #fff; box-shadow: 0 1px 2px rgba(15,23,42,.08); border-bottom-left-radius: 6px; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-user { border-bottom-right-radius: 6px; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-chips { background: #f8fafc; padding: 0 16px 12px; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-chip { border-radius: 999px; border-color: color-mix(in srgb, var(--sellai-svc-accent) 40%, #fff); background: #fff; padding: 7px 14px; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-form { border-top: 0; padding: 12px 14px 6px; background: #fff; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-input { border-radius: 999px; padding: 10px 16px; background: #f1f5f9; border-color: transparent; min-height: 44px; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-input:focus { background: #fff; border-color: var(--sellai-svc-accent); outline: none; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-send { width: 44px; height: 44px; border-radius: 50%; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-notice { background: #fff; padding: 2px 12px 10px; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-formcard { border-radius: 16px; box-shadow: 0 2px 10px rgba(15,23,42,.08); border: 0; }
+#sellai-svc-root.sellai-svc-style-soft .sellai-svc-btn { border-radius: 999px; padding: 9px 18px; }
+
+/* Minimal — Minimal: white header, assistant as plain text with avatar, pill launcher with label */
+#sellai-svc-root.sellai-svc-style-minimal { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-launcher { width: auto; height: 52px; border-radius: 999px; padding: 0 20px 0 16px; gap: 8px; background: #111827; box-shadow: 0 8px 24px rgba(17,24,39,.25); }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-launcher-label { display: inline; font-weight: 600; font-size: 15px; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-launcher svg { width: 22px; height: 22px; }
+#sellai-svc-root.sellai-svc-style-minimal.sellai-svc-open .sellai-svc-launcher { width: 52px; padding: 0; }
+#sellai-svc-root.sellai-svc-style-minimal.sellai-svc-open .sellai-svc-launcher-label, #sellai-svc-root.sellai-svc-style-minimal.sellai-svc-open .sellai-svc-icon-chat { display: none; }
+#sellai-svc-root.sellai-svc-style-minimal.sellai-svc-open .sellai-svc-launcher .sellai-svc-icon-close { display: flex; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-panel { width: 390px; height: 600px; border-radius: 16px; border: 1px solid #e5e7eb; box-shadow: 0 20px 50px rgba(17,24,39,.15); }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-header { background: #fff; color: #111827; border-bottom: 1px solid #f1f5f9; padding: 10px 10px 10px 14px; gap: 10px; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-avatar { display: flex; width: 28px; height: 28px; border-radius: 8px; font-size: 13px; background: var(--sellai-svc-accent); color: #fff; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-subtitle { display: block; color: #6b7280; opacity: 1; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-icon { color: #6b7280; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-icon:hover { background: #f3f4f6; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-log { padding: 20px 18px; gap: 14px; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-assistant { background: transparent; padding: 0 0 0 34px; max-width: 100%; position: relative; border-radius: 0; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-assistant::before { content: ""; position: absolute; left: 0; top: 2px; width: 24px; height: 24px; border-radius: 8px; background: var(--sellai-svc-accent); opacity: .9; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-user { background: #f3f4f6; color: #111827; border-radius: 16px; border-bottom-right-radius: 16px; padding: 9px 14px; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-error { background: #fef2f2; padding: 8px 12px 8px 34px; border-radius: 10px; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-chip { border-color: #e5e7eb; color: #111827; border-radius: 10px; background: #fff; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-chip:hover { border-color: var(--sellai-svc-accent); background: #fff; color: var(--sellai-svc-accent); }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-form { margin: 0 12px 4px; border: 1px solid #e5e7eb; border-radius: 14px; padding: 6px 6px 6px 12px; align-items: center; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-form:focus-within { border-color: var(--sellai-svc-accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--sellai-svc-accent) 18%, transparent); }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-input { border: 0; padding: 6px 0; min-height: 32px; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-input:focus-visible { outline: none; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-send { width: 36px; height: 36px; border-radius: 10px; background: #111827; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-notice { padding: 6px 12px 10px; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-formcard { padding: 14px; border-radius: 12px; border: 1px solid #e5e7eb; margin-left: 34px; width: auto; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-formcard::before { display: none; }
+#sellai-svc-root.sellai-svc-style-minimal .sellai-svc-btn { background: #111827; border-radius: 10px; }
+
+/* Bold — Bold: tall coloured header with greeting, floating cards, launcher with tooltip */
+#sellai-svc-root.sellai-svc-style-bold { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-launcher { width: 64px; height: 64px; border-radius: 20px; position: relative; box-shadow: 0 12px 28px color-mix(in srgb, var(--sellai-svc-accent) 50%, transparent); }
+#sellai-svc-root.sellai-svc-style-bold:not(.sellai-svc-open) .sellai-svc-launcher-label { display: block; position: absolute; right: 76px; top: 50%; transform: translateY(-50%); white-space: nowrap; background: #fff; color: #111827; font-weight: 600; font-size: 14px; padding: 9px 14px; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,.14); }
+#sellai-svc-root.sellai-svc-style-bold.sellai-svc-pos-left:not(.sellai-svc-open) .sellai-svc-launcher-label { right: auto; left: 76px; }
+#sellai-svc-root.sellai-svc-style-bold.sellai-svc-open .sellai-svc-icon-chat { display: none; }
+#sellai-svc-root.sellai-svc-style-bold.sellai-svc-open .sellai-svc-launcher .sellai-svc-icon-close { display: flex; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-panel { width: 380px; height: 620px; border-radius: 24px; background: #f4f4f5; box-shadow: 0 30px 70px rgba(0,0,0,.25); }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-header { flex-wrap: wrap; align-items: center; padding: 12px 10px 34px 16px; gap: 10px; background: var(--sellai-svc-accent); background-image: radial-gradient(circle at 85% -20%, rgba(255,255,255,.35), transparent 55%); }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-avatar { display: flex; width: 32px; height: 32px; border-radius: 10px; background: #fff; color: var(--sellai-svc-accent); align-items: center; justify-content: center; font-weight: 800; font-size: 14px; flex-shrink: 0; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-title { font-size: 15px; font-weight: 700; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-subtitle { display: block; font-size: 11.5px; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-log { margin: -24px 12px 0; background: #fff; border-radius: 18px; box-shadow: 0 4px 18px rgba(0,0,0,.08); padding: 16px 14px; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-msg { border-radius: 16px; padding: 10px 14px; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-assistant { background: #f4f4f5; border-top-left-radius: 4px; border-bottom-left-radius: 16px; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-user { border-top-right-radius: 4px; border-bottom-right-radius: 16px; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-chips { flex-direction: column; padding: 10px 12px 0; gap: 6px; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-chip { border: 0; background: #fff; color: #111827; text-align: left; border-radius: 12px; padding: 10px 14px; box-shadow: 0 1px 3px rgba(0,0,0,.08); font-weight: 500; display: flex; justify-content: space-between; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-chip::after { content: "→"; color: var(--sellai-svc-accent); }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-chip:hover { background: #fff; color: var(--sellai-svc-accent); }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-form { border: 0; margin: 10px 12px 4px; background: #fff; border-radius: 16px; padding: 6px 6px 6px 14px; box-shadow: 0 2px 10px rgba(0,0,0,.08); align-items: center; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-input { border: 0; padding: 8px 0; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-input:focus-visible { outline: none; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-send { border-radius: 12px; width: 42px; height: 42px; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-notice { padding: 6px 12px 12px; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-formcard { border: 0; background: #fafafa; border-radius: 14px; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-btn { border-radius: 12px; padding: 10px 18px; }
+
+
+/* "Leave your contact details" button under a reply */
+#sellai-svc-root .sellai-svc-cta { align-self: flex-start; border: 1px solid var(--sellai-svc-accent); background: #fff; color: var(--sellai-svc-accent); border-radius: 999px; padding: 8px 16px; font-weight: 600; font-size: 13px; }
+#sellai-svc-root .sellai-svc-cta::before { content: "✉"; margin-right: 6px; }
+#sellai-svc-root .sellai-svc-cta:hover { background: var(--sellai-svc-accent); color: #fff; }
+
+/* Contact button that stays above the input once the form was offered */
+#sellai-svc-root .sellai-svc-bar { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; margin: 2px 14px 8px; border: 1px solid var(--sellai-svc-accent); background: #fff; color: var(--sellai-svc-accent); border-radius: 999px; padding: 6px 14px; font: 600 13px/1.3 inherit; font-family: inherit; cursor: pointer; flex: none; }
+#sellai-svc-root .sellai-svc-bar:hover { background: var(--sellai-svc-accent); color: #fff; }
+#sellai-svc-root .sellai-svc-bar[hidden] { display: none; }
+#sellai-svc-root.sellai-svc-style-bold .sellai-svc-bar { margin: 10px 12px 0; }
+#sellai-svc-root .sellai-svc-quick .sellai-svc-form-intro strong { word-break: break-all; }
+
+/* ── Phones: full-screen chat like a messaging app, in every style ─────────────
+ * The panel covers the screen (height follows the visible viewport, so the input
+ * stays above the keyboard), the launcher hides, the page behind does not scroll,
+ * notch and home-bar areas are respected, and inputs use 16px so iOS does not zoom. */
+@media (max-width: 600px) {
+	#sellai-svc-root[class] { bottom: max(16px, env(safe-area-inset-bottom)); }
+	#sellai-svc-root[class].sellai-svc-pos-right { right: 16px; }
+	#sellai-svc-root[class].sellai-svc-pos-left { left: 16px; }
+	#sellai-svc-root[class].sellai-svc-open { inset: 0; top: 0; right: 0; bottom: 0; left: 0; z-index: 2147483000; background: var(--sellai-svc-bg); }
+	#sellai-svc-root[class].sellai-svc-open.sellai-svc-style-bold { background: #f4f4f5; }
+	#sellai-svc-root[class].sellai-svc-open .sellai-svc-launcher { display: none; }
+	#sellai-svc-root[class].sellai-svc-open .sellai-svc-panel {
+		position: fixed; top: 0; left: 0; right: 0;
+		width: 100%; max-width: none;
+		height: var(--sellai-svc-vh, 100dvh); max-height: none;
+		margin: 0; border-radius: 0; border: 0; box-shadow: none; animation: none;
+	}
+	#sellai-svc-root[class] .sellai-svc-header { padding-top: max(9px, env(safe-area-inset-top)); padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(10px, env(safe-area-inset-right)); }
+	#sellai-svc-root[class] .sellai-svc-icon { width: 38px; height: 38px; }
+	#sellai-svc-root[class] .sellai-svc-log { margin-left: 0; margin-right: 0; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+	#sellai-svc-root[class].sellai-svc-style-bold .sellai-svc-log { margin: -24px 10px 0; }
+	#sellai-svc-root[class] .sellai-svc-msg { max-width: 88%; }
+	#sellai-svc-root[class] .sellai-svc-input,
+	#sellai-svc-root[class] .sellai-svc-field input,
+	#sellai-svc-root[class] .sellai-svc-field select,
+	#sellai-svc-root[class] .sellai-svc-field textarea { font-size: 16px; }
+	#sellai-svc-root[class] .sellai-svc-notice { padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+	#sellai-svc-root[class] .sellai-svc-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 10px; }
+	#sellai-svc-root[class] .sellai-svc-chips::-webkit-scrollbar { display: none; }
+	#sellai-svc-root[class] .sellai-svc-chip { flex: none; }
+	#sellai-svc-root[class].sellai-svc-style-bold .sellai-svc-chips { flex-direction: column; flex-wrap: nowrap; overflow: visible; }
+	#sellai-svc-root[class].sellai-svc-kb .sellai-svc-chips { display: none; }
+}
+html.sellai-svc-lock, html.sellai-svc-lock body { overflow: hidden !important; overscroll-behavior: none; }

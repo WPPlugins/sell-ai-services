@@ -1,0 +1,1459 @@
+# Copyright (C) 2026 creatywniwsieci.pl
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Sell.AI Assistant for Services 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sell-ai-services\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-15T12:03:40+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: sell-ai-services\n"
+
+#. Plugin Name of the plugin
+#: sell-ai-services.php
+#: includes/admin/class-admin.php:43
+#: includes/admin/class-admin.php:112
+msgid "Sell.AI Assistant for Services"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: sell-ai-services.php
+msgid "https://trysellai.com"
+msgstr ""
+
+#. Description of the plugin
+#: sell-ai-services.php
+msgid "AI chat assistant for service businesses: answers questions about your services, prices and opening hours, and collects enquiries and booking requests. No WooCommerce required."
+msgstr ""
+
+#. Author of the plugin
+#: sell-ai-services.php
+msgid "creatywniwsieci.pl"
+msgstr ""
+
+#. Author URI of the plugin
+#: sell-ai-services.php
+msgid "https://creatywniwsieci.pl/"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:27
+msgid "The assistant uses these details to answer questions about where you are, when you are open and how to book. Leave a field empty if it does not apply."
+msgstr ""
+
+#: includes/admin/class-admin-business.php:28
+msgid "Business details"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:41
+msgid "List your services. Price and duration are free text, e.g. \"from 80 zł\", \"150-200 zł\", \"quote after inspection\", \"60 min\", \"2-3 days\". The assistant quotes only what is here."
+msgstr ""
+
+#: includes/admin/class-admin-business.php:45
+msgid "Services and prices"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:49
+#: includes/admin/class-admin-business.php:99
+#: includes/admin/class-admin-enquiries.php:58
+#: includes/admin/class-admin-enquiries.php:297
+#: includes/admin/class-admin-enquiries.php:400
+#: includes/class-enquiries.php:648
+#: includes/class-enquiries.php:782
+#: includes/class-frontend.php:84
+msgid "Service"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:50
+#: includes/admin/class-admin-business.php:103
+msgid "Price"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:51
+#: includes/admin/class-admin-business.php:104
+msgid "Duration"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:52
+#: includes/admin/class-admin-business.php:105
+msgid "Active"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:53
+msgid "Actions"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:68
+msgid "+ Add service"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:70
+msgid "Save services"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:73
+msgid "Delete all services? This cannot be undone."
+msgstr ""
+
+#. translators: %d: number of services
+#: includes/admin/class-admin-business.php:79
+#, php-format
+msgid "Delete all services (%d)"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:99
+msgid "e.g. Women's haircut"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:100
+msgid "Short description (optional)"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:100
+msgid "Description"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:101
+msgid "Link to the service page (optional)"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:101
+msgid "Link"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:103
+msgid "from 80 zł"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:104
+msgid "60 min"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:107
+msgid "Move up"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:108
+msgid "Move down"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:109
+msgid "Remove"
+msgstr ""
+
+#: includes/admin/class-admin-business.php:120
+#: includes/admin/class-admin-business.php:135
+#: includes/admin/class-admin-conversations.php:268
+#: includes/admin/class-admin-enquiries.php:215
+#: includes/admin/class-admin-enquiries.php:371
+#: includes/admin/class-admin-enquiries.php:391
+#: includes/admin/class-admin-knowledge.php:294
+#: includes/admin/class-admin-knowledge.php:328
+#: includes/admin/class-admin-knowledge.php:358
+#: includes/admin/class-admin-settings.php:351
+#: includes/admin/class-admin-settings.php:370
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:38
+msgid "First message"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:39
+#: includes/admin/class-admin-conversations.php:347
+#: includes/admin/class-admin-enquiries.php:59
+msgid "Contact"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:40
+#: includes/admin/class-admin-conversations.php:326
+#: includes/admin/class-admin-conversations.php:354
+msgid "Messages"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:41
+#: includes/admin/class-admin-conversations.php:359
+msgid "Page"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:42
+#: includes/admin/class-admin-conversations.php:352
+msgid "Last message"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:60
+#: includes/admin/class-admin-enquiries.php:85
+#: includes/admin/class-admin-knowledge.php:48
+msgid "Delete"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:106
+#: includes/admin/class-admin-enquiries.php:44
+msgid "All"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:107
+msgid "Missed contacts"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:127
+msgid "(no messages)"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:129
+#: includes/admin/class-admin-enquiries.php:125
+msgid "View"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:175
+msgid "No missed contacts. Every visitor who wanted to be contacted sent an enquiry."
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:178
+msgid "No conversations yet."
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:220
+msgid "Enquiry sent"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:223
+msgid "Left contact in chat"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:227
+msgid "Wanted contact, no enquiry"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:302
+msgid "Search messages"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:318
+msgid "Conversation not found."
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:323
+msgid "All conversations"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:331
+msgid "Visitor"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:331
+#: includes/admin/class-admin-settings.php:32
+msgid "Assistant"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:333
+msgid "contact details, not sent to AI"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:344
+#: includes/admin/class-admin-enquiries.php:304
+#: includes/admin/class-admin-enquiries.php:400
+#: includes/class-enquiries.php:654
+#: includes/class-enquiries.php:783
+msgid "Details"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:350
+msgid "Started"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:356
+msgid "Tokens"
+msgstr ""
+
+#: includes/admin/class-admin-conversations.php:375
+msgid "Delete conversation"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:57
+#: includes/admin/class-admin-enquiries.php:289
+#: includes/admin/class-admin-enquiries.php:400
+#: includes/class-enquiries.php:639
+#: includes/class-enquiries.php:779
+#: includes/class-frontend.php:86
+msgid "Name"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:60
+#: includes/admin/class-admin-enquiries.php:338
+#: includes/admin/class-admin-enquiries.php:340
+#: includes/admin/class-admin-enquiries.php:400
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:61
+#: includes/admin/class-admin-enquiries.php:400
+#: includes/class-enquiries.php:778
+#: includes/class-enquiries.php:800
+msgid "Date"
+msgstr ""
+
+#. translators: %s: status name
+#: includes/admin/class-admin-enquiries.php:83
+#, php-format
+msgid "Mark as: %s"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:173
+msgid "No enquiries yet. The assistant offers the form when a visitor wants to book, get a quote or be contacted."
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:245
+msgid "The enquiry form is turned off."
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:245
+msgid "Turn it on"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:254
+msgid "Search enquiries"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:262
+msgid "Export to CSV"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:275
+msgid "Enquiry not found."
+msgstr ""
+
+#. translators: %s: business name
+#: includes/admin/class-admin-enquiries.php:281
+#, php-format
+msgid "Your enquiry – %s"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:283
+msgid "All enquiries"
+msgstr ""
+
+#. translators: %d: enquiry number
+#: includes/admin/class-admin-enquiries.php:287
+#, php-format
+msgid "Enquiry #%d"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:291
+#: includes/admin/class-admin-enquiries.php:400
+#: includes/admin/class-admin-settings.php:69
+#: includes/class-enquiries.php:58
+#: includes/class-enquiries.php:641
+#: includes/class-enquiries.php:780
+#: includes/class-frontend.php:87
+#: includes/class-frontend.php:90
+msgid "Phone"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:294
+#: includes/admin/class-admin-enquiries.php:400
+#: includes/admin/class-admin-settings.php:70
+#: includes/class-enquiries.php:59
+#: includes/class-enquiries.php:644
+#: includes/class-enquiries.php:781
+#: includes/class-frontend.php:88
+#: includes/class-frontend.php:91
+msgid "E-mail"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:296
+#: includes/admin/class-admin-enquiries.php:400
+#: includes/class-enquiries.php:646
+#: includes/class-frontend.php:89
+msgid "Preferred contact"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:301
+msgid "Received"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:308
+#: includes/class-enquiries.php:655
+msgid "Conversation summary (AI)"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:312
+msgid "Reply by e-mail"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:314
+msgid "Consent given:"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:321
+msgid "Conversation"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:329
+msgid "Open the conversation →"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:348
+#: includes/admin/class-admin-enquiries.php:400
+msgid "Internal notes"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:351
+msgid "Save"
+msgstr ""
+
+#: includes/admin/class-admin-enquiries.php:400
+msgid "Other fields"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:32
+#: includes/admin/class-admin-knowledge.php:273
+msgid "Title"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:33
+msgid "Source"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:34
+msgid "Length"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:35
+msgid "Used by the assistant"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:36
+msgid "Updated"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:45
+msgid "Use"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:46
+msgid "Do not use"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:47
+msgid "Re-import from page"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:78
+msgid "(no title)"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:80
+msgid "Page changed"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:82
+msgid "Edit"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:99
+msgid "Written by hand"
+msgstr ""
+
+#. translators: %s: number of characters
+#: includes/admin/class-admin-knowledge.php:102
+#, php-format
+msgid "%s characters"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:104
+msgid "Yes"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:128
+msgid "The knowledge base is empty. Import pages such as Pricing, FAQ, About or Contact, or add an entry by hand."
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:166
+msgid "Texts the assistant may use to answer: imported from your pages or written by hand. Only public content goes here; it is sent to the AI provider together with the visitor's question."
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:168
+#: includes/admin/class-admin-knowledge.php:205
+msgid "Import pages"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:169
+#: includes/admin/class-admin-knowledge.php:265
+msgid "Add entry"
+msgstr ""
+
+#. translators: %d: number of entries
+#: includes/admin/class-admin-knowledge.php:175
+#, php-format
+msgid "%d imported page was edited after the import. Select it and choose \"Re-import from page\" to update the knowledge base."
+msgid_plural "%d imported pages were edited after the import. Select them and choose \"Re-import from page\" to update the knowledge base."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-admin-knowledge.php:182
+msgid "Search the knowledge base"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:201
+#: includes/admin/class-admin-knowledge.php:260
+#: includes/admin/class-admin.php:77
+msgid "Knowledge base"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:206
+msgid "Choose pages with information for customers: services, pricing, FAQ, about, contact, rules. Skip blog posts that do not help answer questions. Private and password-protected pages are not listed."
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:234
+msgid "(already imported)"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:236
+msgid "view"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:242
+msgid "Import selected"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:255
+msgid "Entry not found."
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:265
+msgid "Edit entry"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:268
+msgid "Imported from:"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:269
+msgid "You can shorten or correct the text. Re-importing the page replaces your changes."
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:277
+msgid "Content"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:282
+msgid "The assistant uses this entry"
+msgstr ""
+
+#: includes/admin/class-admin-knowledge.php:284
+msgid "Save entry"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:31
+msgid "AI connection"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:33
+msgid "Chat window"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:34
+#: includes/admin/class-admin-start.php:83
+#: includes/admin/class-admin.php:73
+msgid "Enquiries"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:35
+msgid "Limits and data"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:57
+msgid "Chat enabled"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:57
+msgid "Show the chat on the website."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:58
+msgid "AI provider"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:59
+msgid "OpenAI API key"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:59
+msgid "Only for the OpenAI option. Create a key at platform.openai.com → API keys. OpenAI bills you directly for usage."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:60
+msgid "Model"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:60
+msgid "Only for the OpenAI option. GPT-5 mini is fast and cheap and works well for most businesses."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:61
+msgid "Max reply length (tokens)"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:61
+msgid "About 600 is enough for a few sentences."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:62
+msgid "Creativity"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:62
+msgid "0 = precise, 1 = more varied. Ignored by GPT-5 models."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:63
+msgid "Business name"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:63
+msgid "Empty = the site title."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:64
+msgid "Assistant name"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:64
+msgid "Optional, e.g. \"Anna\". Empty = no name."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:65
+msgid "Tone"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:66
+msgid "Additional information"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:66
+msgid "Anything else the assistant may tell visitors that is not in Services, Business or the knowledge base. The assistant does not invent facts that are not in your data."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:67
+msgid "Address"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:68
+msgid "Service area"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:68
+msgid "For mobile services, e.g. \"Warsaw and up to 30 km\"."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:71
+msgid "Opening hours"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:72
+msgid "Note on opening hours"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:72
+msgid "E.g. \"Saturdays by appointment only\" or \"Closed 24-26 December\"."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:73
+msgid "Online booking link"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:73
+msgid "Your booking system (Booksy, Calendly, Amelia, Bookly…). The assistant gives this link to visitors who want to book."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:74
+msgid "Contact page"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:75
+msgid "Rules"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:75
+msgid "Booking, cancellation, deposits, payment methods, warranty…"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:76
+msgid "Enquiry form"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:76
+msgid "The assistant offers a short form when a visitor wants to book, get a quote or be contacted."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:77
+msgid "How the form opens"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:77
+msgid "With a button, the visitor decides when to leave their details."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:78
+msgid "Send enquiries to"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:78
+msgid "Empty = the site admin e-mail."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:79
+msgid "Confirmation in the chat"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:79
+msgid "Empty = \"Thank you! We have received your enquiry and will contact you soon.\""
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:80
+msgid "Privacy policy link"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:80
+msgid "Shown next to the consent checkbox. Empty = the privacy policy page set in Settings → Privacy."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:81
+msgid "Confirmation e-mail"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:81
+msgid "Also send a confirmation e-mail to the visitor (when they gave an e-mail address)."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:82
+msgid "Confirmation subject"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:82
+msgid "Empty = \"We have received your enquiry\"."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:83
+msgid "Confirmation text"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:83
+msgid "Empty = a short default text. You can use {name} and {business}."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:84
+msgid "Extra instructions"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:84
+msgid "Optional, e.g. \"Always suggest a free consultation first.\""
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:85
+msgid "Chat title"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:85
+msgid "Empty = the business name."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:86
+msgid "Welcome message"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:86
+msgid "Empty = default greeting."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:87
+msgid "Quick replies"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:87
+msgid "One per line, up to 4. Shown as buttons under the welcome message."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:88
+msgid "Style"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:88
+msgid "All styles use your colour."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:89
+msgid "Colour"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:90
+msgid "Position"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:91
+msgid "Show the chat"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:92
+msgid "Messages per conversation"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:92
+msgid "0 = no limit."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:93
+msgid "Messages per visitor per hour"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:93
+msgid "Counted by IP address. 0 = no limit."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:94
+msgid "AI replies per day (whole site)"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:94
+msgid "Protects your AI budget. 0 = no limit."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:95
+msgid "Conversation memory (exchanges)"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:95
+msgid "How many previous questions and answers are sent with each message."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:96
+msgid "Keep conversations for (days)"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:96
+msgid "Older conversations are deleted automatically. 0 = keep forever."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:105
+msgid "WordPress AI needs WordPress 7.0 or later. Until then the assistant uses OpenAI with your key."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:108
+msgid "A text generation provider is set up in WordPress."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:109
+msgid "No provider is set up in WordPress yet (Settings → Connectors)."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:110
+msgid "WordPress AI uses the provider set up in Settings → Connectors. Automatic: OpenAI when a key is saved below, otherwise WordPress AI."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:110
+msgid "With WordPress AI the reply appears at once instead of word by word."
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:131
+msgid "Automatic"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:132
+msgid "WordPress AI"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:133
+msgid "OpenAI (your own API key)"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:136
+msgid "Friendly"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:137
+msgid "Professional"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:138
+msgid "Casual"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:141
+msgid "Soft"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:142
+msgid "Minimal"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:143
+msgid "Bold"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:146
+msgid "The assistant shows a \"Leave your contact details\" button (recommended)"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:147
+msgid "The form opens by itself"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:150
+msgid "Bottom right"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:151
+msgid "Bottom left"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:154
+msgid "On all pages"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:155
+msgid "Nowhere (testing)"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:197
+msgid "Remove the saved API key"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:279
+msgid "Saved (enter a new key to replace it)"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:280
+msgid "Test connection"
+msgstr ""
+
+#: includes/admin/class-admin-settings.php:334
+msgid "open"
+msgstr ""
+
+#. translators: %s: weekday
+#: includes/admin/class-admin-settings.php:337
+#, php-format
+msgid "%s from"
+msgstr ""
+
+#. translators: %s: weekday
+#: includes/admin/class-admin-settings.php:340
+#, php-format
+msgid "%s to"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:26
+msgid "Connect AI: WordPress AI or your OpenAI key"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:31
+msgid "Add your services with prices and duration"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:36
+msgid "Enter your opening hours, address and contact details"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:41
+msgid "Import pages with information for customers (FAQ, pricing, rules)"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:46
+msgid "Set the welcome message and the colour of the chat"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:62
+msgid "Getting started"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:71
+msgid "(done)"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:77
+msgid "Open the website and try the chat"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:85
+msgid "new"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:86
+#: includes/admin/class-admin-start.php:104
+msgid "total"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:88
+msgid "View enquiries →"
+msgstr ""
+
+#. translators: %s: number of conversations
+#: includes/admin/class-admin-start.php:93
+#, php-format
+msgid "%s visitor in the last 7 days wanted to be contacted but did not send an enquiry."
+msgid_plural "%s visitors in the last 7 days wanted to be contacted but did not send an enquiry."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-admin-start.php:95
+msgid "See missed contacts →"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:100
+#: includes/admin/class-admin.php:74
+msgid "Conversations"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:102
+msgid "today"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:103
+msgid "last 7 days"
+msgstr ""
+
+#. translators: 1: AI replies today, 2: daily limit
+#: includes/admin/class-admin-start.php:110
+#, php-format
+msgid "AI replies today: %1$s of %2$s (daily limit)."
+msgstr ""
+
+#. translators: %s: AI replies today
+#: includes/admin/class-admin-start.php:113
+#, php-format
+msgid "AI replies today: %s."
+msgstr ""
+
+#: includes/admin/class-admin-start.php:117
+msgid "View conversations →"
+msgstr ""
+
+#: includes/admin/class-admin.php:37
+msgid "AI Assistant"
+msgstr ""
+
+#. translators: %s: number of new enquiries
+#: includes/admin/class-admin.php:40
+#, php-format
+msgid "%s new enquiry"
+msgid_plural "%s new enquiries"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-admin.php:72
+msgid "Start"
+msgstr ""
+
+#: includes/admin/class-admin.php:75
+msgid "Services"
+msgstr ""
+
+#: includes/admin/class-admin.php:76
+msgid "Business"
+msgstr ""
+
+#: includes/admin/class-admin.php:78
+#: includes/admin/class-admin.php:267
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:105
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/admin/class-admin.php:165
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin/class-admin.php:166
+msgid "Conversations deleted."
+msgstr ""
+
+#: includes/admin/class-admin.php:167
+msgid "The API key has been removed."
+msgstr ""
+
+#: includes/admin/class-admin.php:168
+msgid "Enquiry updated."
+msgstr ""
+
+#: includes/admin/class-admin.php:169
+msgid "Enquiries deleted."
+msgstr ""
+
+#: includes/admin/class-admin.php:170
+msgid "Knowledge base updated."
+msgstr ""
+
+#: includes/admin/class-admin.php:171
+msgid "Entries deleted."
+msgstr ""
+
+#: includes/admin/class-admin.php:172
+msgid "All services deleted."
+msgstr ""
+
+#. translators: %d: number of pages
+#: includes/admin/class-admin.php:180
+#, php-format
+msgid "%d page imported."
+msgid_plural "%d pages imported."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of pages
+#: includes/admin/class-admin.php:183
+#, php-format
+msgid "%d page could not be imported (no text found)."
+msgid_plural "%d pages could not be imported (no text found)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-admin.php:210
+msgid "Testing…"
+msgstr ""
+
+#: includes/admin/class-admin.php:211
+msgid "Connection works."
+msgstr ""
+
+#: includes/admin/class-admin.php:212
+msgid "Connection failed:"
+msgstr ""
+
+#: includes/admin/class-admin.php:213
+msgid "Delete the selected conversations? This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-admin.php:230
+msgid "The chat is hidden until AI is connected: set up a provider in Settings → Connectors (WordPress 7.0+) or add an OpenAI API key."
+msgstr ""
+
+#: includes/admin/class-admin.php:232
+msgid "Connect AI"
+msgstr ""
+
+#: includes/admin/class-admin.php:240
+msgid "Last AI error:"
+msgstr ""
+
+#: includes/admin/class-admin.php:256
+msgid "Select all"
+msgstr ""
+
+#: includes/admin/class-admin.php:257
+msgid "Deselect all"
+msgstr ""
+
+#: includes/class-ai.php:147
+msgid "No AI provider is set up in WordPress. Configure one under Settings → Connectors, or enter an OpenAI key."
+msgstr ""
+
+#: includes/class-chat.php:142
+msgid "The chat is currently unavailable."
+msgstr ""
+
+#: includes/class-chat.php:145
+msgid "Please type a message."
+msgstr ""
+
+#. translators: %d: maximum number of characters
+#: includes/class-chat.php:149
+#, php-format
+msgid "The message is too long (max. %d characters)."
+msgstr ""
+
+#: includes/class-chat.php:180
+msgid "The assistant is not available right now. Please contact us directly."
+msgstr ""
+
+#: includes/class-chat.php:243
+msgid "Sorry, something went wrong. Please try again in a moment."
+msgstr ""
+
+#: includes/class-enquiries.php:46
+msgid "New"
+msgstr ""
+
+#: includes/class-enquiries.php:47
+msgid "Contacted"
+msgstr ""
+
+#: includes/class-enquiries.php:48
+msgid "Booked"
+msgstr ""
+
+#: includes/class-enquiries.php:49
+msgid "Closed"
+msgstr ""
+
+#: includes/class-enquiries.php:60
+#: includes/class-frontend.php:92
+msgid "Either"
+msgstr ""
+
+#: includes/class-enquiries.php:387
+msgid "The form is currently unavailable."
+msgstr ""
+
+#: includes/class-enquiries.php:411
+msgid "Please enter your name."
+msgstr ""
+
+#: includes/class-enquiries.php:414
+msgid "Please enter a valid e-mail address."
+msgstr ""
+
+#: includes/class-enquiries.php:417
+msgid "Please enter a valid phone number."
+msgstr ""
+
+#: includes/class-enquiries.php:420
+msgid "Please enter a phone number or an e-mail address."
+msgstr ""
+
+#: includes/class-enquiries.php:423
+msgid "Please accept the processing of your data."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/class-enquiries.php:447
+#, php-format
+msgid "Please fill in: %s"
+msgstr ""
+
+#: includes/class-enquiries.php:461
+msgid "Too many enquiries were sent from your connection. Please try again later or contact us directly."
+msgstr ""
+
+#. translators: %d: enquiry number
+#: includes/class-enquiries.php:483
+#, php-format
+msgid "Enquiry #%d sent."
+msgstr ""
+
+#. translators: %s: business name
+#: includes/class-enquiries.php:554
+#, php-format
+msgid "I agree that %s may process my data to answer this enquiry."
+msgstr ""
+
+#. translators: %s: privacy policy URL
+#: includes/class-enquiries.php:561
+#, php-format
+msgid "Privacy policy: %s"
+msgstr ""
+
+#: includes/class-enquiries.php:563
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/class-enquiries.php:571
+msgid "Thank you! We have received your enquiry and will contact you soon."
+msgstr ""
+
+#. translators: 1: service, 2: visitor name
+#: includes/class-enquiries.php:637
+#, php-format
+msgid "New enquiry: %1$s – %2$s"
+msgstr ""
+
+#. translators: %s: visitor name
+#: includes/class-enquiries.php:637
+#, php-format
+msgid "New enquiry from %s"
+msgstr ""
+
+#: includes/class-enquiries.php:657
+msgid "A visitor sent an enquiry from the chat on your website."
+msgstr ""
+
+#: includes/class-enquiries.php:658
+msgid "Reply to this e-mail to answer the visitor directly."
+msgstr ""
+
+#: includes/class-enquiries.php:672
+msgid "Enquiry and full conversation:"
+msgstr ""
+
+#: includes/class-enquiries.php:692
+msgid "New enquiry"
+msgstr ""
+
+#: includes/class-enquiries.php:696
+msgid "Open the enquiry"
+msgstr ""
+
+#: includes/class-enquiries.php:698
+msgid "Sent by Sell.AI Assistant for Services from your website."
+msgstr ""
+
+#: includes/class-enquiries.php:713
+msgid "We have received your enquiry"
+msgstr ""
+
+#. translators: {name} and {business} are placeholders, keep them.
+#: includes/class-enquiries.php:717
+msgid ""
+"Hello {name},\n"
+"\n"
+"thank you for your enquiry. We will get back to you as soon as possible.\n"
+"\n"
+"{business}"
+msgstr ""
+
+#: includes/class-enquiries.php:729
+#: includes/class-frontend.php:81
+msgid "Your enquiry"
+msgstr ""
+
+#: includes/class-enquiries.php:746
+#: includes/class-enquiries.php:759
+#: includes/class-enquiries.php:775
+#: includes/class-enquiries.php:797
+msgid "AI Assistant enquiries"
+msgstr ""
+
+#: includes/class-enquiries.php:801
+msgid "Contact typed in the chat"
+msgstr ""
+
+#: includes/class-frontend.php:70
+msgid "Open chat"
+msgstr ""
+
+#: includes/class-frontend.php:71
+msgid "Close chat"
+msgstr ""
+
+#: includes/class-frontend.php:72
+msgid "New conversation"
+msgstr ""
+
+#: includes/class-frontend.php:73
+msgid "Type your message…"
+msgstr ""
+
+#: includes/class-frontend.php:74
+msgid "Send"
+msgstr ""
+
+#: includes/class-frontend.php:75
+msgid "Typing…"
+msgstr ""
+
+#: includes/class-frontend.php:76
+msgid "AI assistant · replies instantly"
+msgstr ""
+
+#: includes/class-frontend.php:77
+msgid "Ask us"
+msgstr ""
+
+#: includes/class-frontend.php:79
+msgid "AI assistant. Answers may contain mistakes."
+msgstr ""
+
+#: includes/class-frontend.php:80
+msgid "Send an enquiry"
+msgstr ""
+
+#: includes/class-frontend.php:82
+#: includes/class-frontend.php:98
+msgid "Leave your contact details"
+msgstr ""
+
+#: includes/class-frontend.php:83
+msgid "Leave your details and we will get back to you."
+msgstr ""
+
+#: includes/class-frontend.php:85
+msgid "What do you need?"
+msgstr ""
+
+#: includes/class-frontend.php:93
+msgid "Give a phone number or an e-mail address."
+msgstr ""
+
+#: includes/class-frontend.php:94
+msgid "Send enquiry"
+msgstr ""
+
+#: includes/class-frontend.php:95
+msgid "Sending…"
+msgstr ""
+
+#: includes/class-frontend.php:96
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-frontend.php:97
+msgid "Preparing the form…"
+msgstr ""
+
+#: includes/class-frontend.php:99
+msgid "Shall we get back to you?"
+msgstr ""
+
+#. translators: %s: phone number or e-mail address typed by the visitor
+#: includes/class-frontend.php:101
+#, php-format
+msgid "We will contact you at %s. Just add your name and confirm."
+msgstr ""
+
+#: includes/class-frontend.php:102
+msgid "Add more details"
+msgstr ""
+
+#: includes/class-frontend.php:103
+msgid "Your contact details stay on this website and are not sent to the AI."
+msgstr ""
+
+#: includes/class-knowledge.php:233
+msgid "Only published pages without a password can be imported."
+msgstr ""
+
+#: includes/class-knowledge.php:237
+msgid "No text found on this page."
+msgstr ""
+
+#: includes/class-limits.php:35
+msgid "This conversation has reached its message limit. Please start a new one or contact us directly."
+msgstr ""
+
+#: includes/class-limits.php:44
+msgid "Too many messages. Please try again in a while."
+msgstr ""
+
+#: includes/class-privacy.php:29
+msgid "This website uses an AI chat assistant. Messages you type in the chat are sent to the AI provider chosen by the site owner (for example OpenAI) to generate replies and are stored on this website for the period set by the site owner, so that the conversation can continue and the site owner can review it."
+msgstr ""
+
+#: includes/class-privacy.php:30
+msgid "The chat sets a cookie with a random identifier of your conversation (sellaisvc_session, valid for 7 days). Please do not share sensitive personal data in the chat."
+msgstr ""
+
+#: includes/class-settings.php:266
+msgid "Chat with us"
+msgstr ""
+
+#: includes/class-settings.php:274
+msgid "Hi! How can I help you? Ask me about our services, prices or opening hours."
+msgstr ""
+
+#: includes/class-settings.php:284
+msgid "What services do you offer?"
+msgstr ""
+
+#: includes/class-settings.php:285
+msgid "How much does it cost?"
+msgstr ""
+
+#: includes/class-settings.php:286
+msgid "What are your opening hours?"
+msgstr ""
