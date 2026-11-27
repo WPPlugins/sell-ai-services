@@ -2,9 +2,9 @@
 Contributors: creatywniwsiecipl
 Tags: ai chatbot, chat, openai, booking, lead generation
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,7 +93,7 @@ GPT-5 mini (default) gives good answers at a low cost. You can choose another mo
 
 = Is there a Pro version? =
 
-Yes, an optional Pro add-on (sold separately on trysellai.com) adds AI suggestions from your pages (services, prices and opening hours) with conflict detection, automatic re-import of edited pages, semantic search in the knowledge base, extra enquiry fields per service, e-mail addresses per service and webhooks. The free plugin works fully without it.
+Yes, an optional Pro add-on (sold separately, one-time payment: https://trysellai.com/asystent-ai-dla-uslug/) adds AI suggestions from your pages (services, prices and opening hours) with conflict detection, automatic re-import of edited pages, semantic search in the knowledge base, extra enquiry fields per service, e-mail addresses per service and webhooks. The free plugin works fully without it.
 
 = Can I use it with a page cache? =
 
@@ -116,6 +116,9 @@ Yes. If a cached page has an expired security token, the chat fetches a new one 
 
 == Changelog ==
 
+= 1.0.1 =
+* Plugin page link and a short note about the Pro add-on on the Start screen (hidden when Pro is active).
+
 = 1.0.0 =
 * First public release.
 * AI chat through the WordPress AI Client (WordPress 7.0+) or your own OpenAI key, three styles, full-screen chat on phones.
@@ -125,6 +128,9 @@ Yes. If a cached page has an expired security token, the chat fetches a new one 
 * Limits, conversation log with automatic clean-up, personal data export and erasure.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Small update: links to the plugin page.
 
 = 1.0.0 =
 First public release.

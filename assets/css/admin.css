@@ -87,3 +87,4 @@ h3 .sellai-svc-check-buttons { margin-left: 8px; }
 .sellai-svc-line.is-contact { background: #fcf9e8; }
 .sellai-svc-missed { background: #fcf0f1; border-left: 3px solid #d63638; padding: 8px 10px; }
 .sellai-svc-delete-all { max-width: none; margin-top: 4px; border-top: 0; padding-top: 0; }
+.sellai-svc-pro-list { list-style: disc; margin: 0 0 8px 18px; color: #50575e; }

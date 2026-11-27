@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Sell.AI Assistant for Services 1.0.0\n"
+"Project-Id-Version: Sell.AI Assistant for Services 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sell-ai-services\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-15T12:03:40+00:00\n"
+"POT-Creation-Date: 2026-11-24T18:53:49+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: sell-ai-services\n"
@@ -23,7 +23,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: sell-ai-services.php
-msgid "https://trysellai.com"
+msgid "https://trysellai.com/asystent-ai-dla-uslug/"
 msgstr ""
 
 #. Description of the plugin
@@ -1031,6 +1031,26 @@ msgstr ""
 
 #: includes/admin/class-admin-start.php:117
 msgid "View conversations →"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:121
+msgid "Pro add-on"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:123
+msgid "AI suggestions of services, prices and opening hours from your pages"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:124
+msgid "Knowledge base that updates itself when you edit a page"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:125
+msgid "Semantic search, extra form fields and e-mail addresses per service, webhooks"
+msgstr ""
+
+#: includes/admin/class-admin-start.php:127
+msgid "See Pro (one-time payment) →"
 msgstr ""
 
 #: includes/admin/class-admin.php:37

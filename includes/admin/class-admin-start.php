@@ -116,6 +116,17 @@ class SellAI_Svc_Admin_Start {
 					</p>
 					<p><a href="<?php echo esc_url( SellAI_Svc_Admin::url( 'conversations' ) ); ?>"><?php esc_html_e( 'View conversations →', 'sell-ai-services' ); ?></a></p>
 				</div>
+				<?php if ( ! defined( 'SELLAI_SVC_PRO_VERSION' ) ) : ?>
+					<div class="sellai-svc-card sellai-svc-pro-card">
+						<h2><?php esc_html_e( 'Pro add-on', 'sell-ai-services' ); ?></h2>
+						<ul class="sellai-svc-pro-list">
+							<li><?php esc_html_e( 'AI suggestions of services, prices and opening hours from your pages', 'sell-ai-services' ); ?></li>
+							<li><?php esc_html_e( 'Knowledge base that updates itself when you edit a page', 'sell-ai-services' ); ?></li>
+							<li><?php esc_html_e( 'Semantic search, extra form fields and e-mail addresses per service, webhooks', 'sell-ai-services' ); ?></li>
+						</ul>
+						<p><a href="<?php echo esc_url( SELLAI_SVC_PRO_PAGE ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'See Pro (one-time payment) →', 'sell-ai-services' ); ?></a></p>
+					</div>
+				<?php endif; ?>
 			</div>
 		</div>
 		<?php

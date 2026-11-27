@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       Sell.AI Assistant for Services
- * Plugin URI:        https://trysellai.com
+ * Plugin URI:        https://trysellai.com/asystent-ai-dla-uslug/
  * Description:       AI chat assistant for service businesses: answers questions about your services, prices and opening hours, and collects enquiries and booking requests. No WooCommerce required.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            creatywniwsieci.pl
@@ -18,7 +18,8 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SELLAI_SVC_VERSION', '1.0.0' );
+define( 'SELLAI_SVC_VERSION', '1.0.1' );
+define( 'SELLAI_SVC_PRO_PAGE', 'https://trysellai.com/asystent-ai-dla-uslug/' );
 define( 'SELLAI_SVC_FILE', __FILE__ );
 define( 'SELLAI_SVC_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SELLAI_SVC_URL', plugin_dir_url( __FILE__ ) );
