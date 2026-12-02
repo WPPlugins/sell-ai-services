@@ -4,7 +4,7 @@ Tags: ai chatbot, chat, openai, booking, lead generation
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -116,6 +116,9 @@ Yes. If a cached page has an expired security token, the chat fetches a new one 
 
 == Changelog ==
 
+= 1.0.2 =
+* Plugin icon next to the page title in the admin.
+
 = 1.0.1 =
 * Plugin page link and a short note about the Pro add-on on the Start screen (hidden when Pro is active).
 
@@ -128,6 +131,9 @@ Yes. If a cached page has an expired security token, the chat fetches a new one 
 * Limits, conversation log with automatic clean-up, personal data export and erasure.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Small visual update in the admin.
 
 = 1.0.1 =
 Small update: links to the plugin page.

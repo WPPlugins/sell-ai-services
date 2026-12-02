@@ -108,7 +108,7 @@ class SellAI_Svc_Admin {
 		?>
 		<div class="wrap sellai-svc-admin">
 			<div class="sellai-svc-topbar">
-				<span class="sellai-svc-logo" aria-hidden="true">S</span>
+				<img class="sellai-svc-logo" src="<?php echo esc_url( SELLAI_SVC_URL . 'assets/img/icon.png' ); ?>" width="32" height="32" alt="">
 				<h1><?php esc_html_e( 'Sell.AI Assistant for Services', 'sell-ai-services' ); ?></h1>
 				<span class="sellai-svc-version">v<?php echo esc_html( SELLAI_SVC_VERSION ); ?></span>
 			</div>

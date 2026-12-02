@@ -3,7 +3,7 @@
 
 .sellai-svc-topbar { display: flex; align-items: center; gap: 12px; margin: 16px 0 8px; }
 .sellai-svc-topbar h1 { margin: 0; padding: 0; font-size: 23px; font-weight: 400; }
-.sellai-svc-logo { width: 32px; height: 32px; border-radius: 50%; background: var(--sellai-svc-accent); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
+.sellai-svc-logo { width: 32px; height: 32px; border-radius: 6px; flex-shrink: 0; }
 .sellai-svc-version { color: #646970; font-size: 12px; }
 
 .sellai-svc-tab { margin-top: 16px; }
